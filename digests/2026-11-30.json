@@ -1,0 +1,70 @@
+{
+  "digest": {
+    "date": "2026-11-30",
+    "timezone": "Asia/Shanghai",
+    "status": "no_new_listing",
+    "statusNote": "七个 arXiv 官方 New 栏目的最新批次仍为 11 月 26 日，已于当日归档；11 月 30 日生成的七个分类 RSS 均无条目。截至本次核查，未发现尚未处理的新公告批次，不重复统计 11 月 26 日的论文。",
+    "sourceBatch": "no_new_listing:2026-11-30|cs.AI:2026-11-26|cs.CL:2026-11-26|cs.CV:2026-11-26|cs.LG:2026-11-26|cs.RO:2026-11-26|eess.IV:2026-11-26|stat.ML:2026-11-26",
+    "checkedAt": "2026-11-30T05:59:29.363Z",
+    "selectionPolicy": "new_submissions_only",
+    "categories": [
+      {
+        "category": "cs.AI",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/cs.AI/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.CL",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/cs.CL/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.CV",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/cs.CV/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.LG",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/cs.LG/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.RO",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/cs.RO/new",
+        "state": "verified"
+      },
+      {
+        "category": "eess.IV",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/eess.IV/new",
+        "state": "verified"
+      },
+      {
+        "category": "stat.ML",
+        "officialDate": "2026-11-26",
+        "newCount": 0,
+        "sourceUrl": "https://arxiv.org/list/stat.ML/new",
+        "state": "verified"
+      }
+    ],
+    "counts": {
+      "beforeDedup": 0,
+      "afterDedup": 0,
+      "relevant": 0,
+      "selected": 0
+    },
+    "papers": [],
+    "trends": []
+  }
+}
