@@ -1,13 +1,8 @@
 name: Sync arXiv digests to Ubuntu
 
+# Automatic Ubuntu publishing stopped at the owner's request.
 on:
-  push:
-    branches: [arxiv-daily-data]
-    paths:
-      - 'digests/*.json'
-      - 'archive.json'
-      - '.github/workflows/sync-arxiv-ubuntu.yml'
-      - 'scripts/sync_arxiv_ubuntu.py'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,7 +14,7 @@ concurrency:
 
 jobs:
   synchronize:
-    if: github.repository == 'Ideal-ljl/Ideal-ljl' && github.ref == 'refs/heads/arxiv-daily-data'
+    if: ${{ false }} # Ubuntu publishing paused
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
