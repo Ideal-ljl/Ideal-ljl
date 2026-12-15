@@ -1,0 +1,70 @@
+{
+  "digest": {
+    "date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "status": "no_new_listing",
+    "statusNote": "截至北京时间 12 月 15 日 14:00，七类 arXiv 官方 New 与 Recent 均仍显示 12 月 14 日批次。逐类核对 ID，526 篇新投稿已全部计入 12 月 14 日日报。本次尚未看到新的官方批次，不重复计入；下次从 Recent 检查是否有迟到批次。",
+    "sourceBatch": "no_new_listing:2026-12-15|cs.AI:2026-12-14|cs.CL:2026-12-14|cs.CV:2026-12-14|cs.LG:2026-12-14|cs.RO:2026-12-14|eess.IV:2026-12-14|stat.ML:2026-12-14",
+    "checkedAt": "2026-12-15T06:00:20.511Z",
+    "selectionPolicy": "new_submissions_only",
+    "categories": [
+      {
+        "category": "cs.CV",
+        "officialDate": "2026-12-14",
+        "newCount": 131,
+        "sourceUrl": "https://arxiv.org/list/cs.CV/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.AI",
+        "officialDate": "2026-12-14",
+        "newCount": 117,
+        "sourceUrl": "https://arxiv.org/list/cs.AI/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.LG",
+        "officialDate": "2026-12-14",
+        "newCount": 110,
+        "sourceUrl": "https://arxiv.org/list/cs.LG/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.RO",
+        "officialDate": "2026-12-14",
+        "newCount": 76,
+        "sourceUrl": "https://arxiv.org/list/cs.RO/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.CL",
+        "officialDate": "2026-12-14",
+        "newCount": 66,
+        "sourceUrl": "https://arxiv.org/list/cs.CL/new",
+        "state": "verified"
+      },
+      {
+        "category": "stat.ML",
+        "officialDate": "2026-12-14",
+        "newCount": 15,
+        "sourceUrl": "https://arxiv.org/list/stat.ML/new",
+        "state": "verified"
+      },
+      {
+        "category": "eess.IV",
+        "officialDate": "2026-12-14",
+        "newCount": 11,
+        "sourceUrl": "https://arxiv.org/list/eess.IV/new",
+        "state": "verified"
+      }
+    ],
+    "counts": {
+      "beforeDedup": 0,
+      "afterDedup": 0,
+      "relevant": 0,
+      "selected": 0
+    },
+    "papers": [],
+    "trends": []
+  }
+}
