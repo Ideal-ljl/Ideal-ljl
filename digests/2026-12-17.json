@@ -1,0 +1,778 @@
+{
+  "digest": {
+    "date": "2026-12-17",
+    "timezone": "Asia/Shanghai",
+    "status": "partial",
+    "statusNote": "七类官方 New 和 Recent 均核对，12 月 17 日首发 518 篇，跨类及历史核对后为 518 篇。按摘要精选 36 篇，不把候选筛查当作对相关论文总数的穷尽统计；排除以自动驾驶为主的论文。",
+    "sourceBatch": "cs.AI:2026-12-17|cs.CL:2026-12-17|cs.CV:2026-12-17|cs.LG:2026-12-17|cs.RO:2026-12-17|eess.IV:2026-12-17|stat.ML:2026-12-17",
+    "checkedAt": "2026-12-17T06:02:45.772+00:00",
+    "selectionPolicy": "new_submissions_only",
+    "categories": [
+      {
+        "category": "cs.CV",
+        "officialDate": "2026-12-17",
+        "newCount": 161,
+        "sourceUrl": "https://arxiv.org/list/cs.CV/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.AI",
+        "officialDate": "2026-12-17",
+        "newCount": 74,
+        "sourceUrl": "https://arxiv.org/list/cs.AI/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.LG",
+        "officialDate": "2026-12-17",
+        "newCount": 124,
+        "sourceUrl": "https://arxiv.org/list/cs.LG/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.RO",
+        "officialDate": "2026-12-17",
+        "newCount": 82,
+        "sourceUrl": "https://arxiv.org/list/cs.RO/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.CL",
+        "officialDate": "2026-12-17",
+        "newCount": 54,
+        "sourceUrl": "https://arxiv.org/list/cs.CL/new",
+        "state": "verified"
+      },
+      {
+        "category": "stat.ML",
+        "officialDate": "2026-12-17",
+        "newCount": 10,
+        "sourceUrl": "https://arxiv.org/list/stat.ML/new",
+        "state": "verified"
+      },
+      {
+        "category": "eess.IV",
+        "officialDate": "2026-12-17",
+        "newCount": 13,
+        "sourceUrl": "https://arxiv.org/list/eess.IV/new",
+        "state": "verified"
+      }
+    ],
+    "counts": {
+      "beforeDedup": 518,
+      "afterDedup": 518,
+      "relevant": null,
+      "selected": 36
+    },
+    "papers": [
+      {
+        "id": "2612.26544",
+        "title": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLN / UAV 导航"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26544",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26544",
+        "summaryZh": "用同一视觉记忆索引带位姿的 RGB-D 关键帧和探索前沿；先检索并验证候选，找不到就回到有希望的前沿，到达后再次确认目标。",
+        "relevanceZh": "贴合 AgentVLN 的旧记忆召回与现场探索切换。",
+        "recommendationZh": "最值得看的是记忆里有线索但目标已移走时，如何回退并更新记忆。",
+        "topRank": 1,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26008",
+        "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLN / UAV 导航",
+          "世界模型",
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26008",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26008",
+        "summaryZh": "在共享潜空间中先预测目标条件下的未来，再批量想象候选结果并按目标图像相似度排序；报告零样本四足成功率 86.7%、机载 10 Hz。",
+        "relevanceZh": "是四足图像目标导航的世界动作模型，不等同语言指令导航。",
+        "recommendationZh": "可对照 OpenFlyV2，重点比较候选验证加入后的延迟与避障表现。",
+        "topRank": 2,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26670",
+        "title": "TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLN / UAV 导航"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26670",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26670",
+        "summaryZh": "用点云和采集轨迹建立分层的可通行表面图，连接楼梯坡道；运行时融合实时 LiDAR，区分原有台阶、新障碍和地面缺口。",
+        "relevanceZh": "直接对应四足跨楼层建图与执行，但依赖 LiDAR 和先验地图。",
+        "recommendationZh": "可借鉴楼层连通边与实时可通行性的分离，并查看真机四足验证。",
+        "topRank": 3,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26777",
+        "title": "CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI",
+        "published": null,
+        "categories": [
+          "cs.CV",
+          "cs.RO"
+        ],
+        "topics": [
+          "具身智能",
+          "VLN / UAV 导航"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26777",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26777",
+        "summaryZh": "生成从室外步道、入口到公寓相连的可交互住宅社区；简化交互后，模拟测试的进楼率由 56% 升至 92%，目标公寓进入率仅由 12% 升至 16%。",
+        "relevanceZh": "可设计跨室内外、多阶段目标测试。",
+        "recommendationZh": "适合拆分进楼、跨层、到达准确门口三个瓶颈。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25795",
+        "title": "RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "具身智能",
+          "VLN / UAV 导航"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25795",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25795",
+        "summaryZh": "把历史经验组织为可追溯风险卡片和跨案例规则，交由多角色检索、审议与独立执行前检查；模拟授权测试中违规回合从 13 降至 0。",
+        "relevanceZh": "对应部分可观测导航中行动、求证与停止的取舍。",
+        "recommendationZh": "注意体验记录是给定的，值得看规则如何限定适用场景。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25287",
+        "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "具身智能",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25287",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25287",
+        "summaryZh": "包含 73 个动态操作设置，把推理实际等待时间计入连续运行的仿真，并用四种计时模式比较端到端策略与工具型智能体。",
+        "relevanceZh": "适合评估高层 Agent 引入的响应延迟。",
+        "recommendationZh": "可借用持续推进世界的协议，避免暂停仿真掩盖延迟。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25945",
+        "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25945",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25945",
+        "summaryZh": "在 LIBERO 加入传送带速度与重复次数；异步部署并按测得的推理耗时推进仿真，计入耗时后模型排序变化。",
+        "relevanceZh": "涉及动态闭环与时序观测。",
+        "recommendationZh": "可对比双帧增益和优化运行路径的贡献。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26425",
+        "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26425",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26425",
+        "summaryZh": "TwinTrial 配对 419 条 Franka 真机试验与想象轨迹；闭环逐条判定一致率仅 48%–52%，即使总分能正确排序策略。",
+        "relevanceZh": "对应世界模型代替真机做策略评估的可信度。",
+        "recommendationZh": "值得参考同一初始场景配对，而非只报跨策略相关系数。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.27170",
+        "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.27170",
+        "pdfUrl": "https://arxiv.org/pdf/2612.27170",
+        "summaryZh": "L1FT 直接用演示动作块监督单步去噪，在三种 WAM 和两个基准匹配或超过原多步成功率；报告策略加速 3.3–4.3 倍。",
+        "relevanceZh": "可对照 AeroBrain 的单步动作生成。",
+        "recommendationZh": "先比较原生一步与专训一步；硬件加速数字排除了 I/O。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26488",
+        "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26488",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26488",
+        "summaryZh": "把 DINOv3 物体特征和 DA3 几何特征压成语言与状态相关潜变量，联合预测未来潜变量和动作；报告在 RTX 4090D 上约 60 Hz 动作块生成。",
+        "relevanceZh": "对应任务感知视觉压缩和快速动作生成。",
+        "recommendationZh": "适合比较历史融合与动作生成开销，不外推到 Orin。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25728",
+        "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25728",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25728",
+        "summaryZh": "将固定 CVAE 先验改为观测条件先验，仅改先验就提高 LIBERO 和 RoboTwin 2.0 的 SFT 成功率，也支持后续残差修正。",
+        "relevanceZh": "与运动结构先验一样关注动作源分布。",
+        "recommendationZh": "可对照自适应连续先验和显式轨迹原型的取舍。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26459",
+        "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26459",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26459",
+        "summaryZh": "用已有策略上一次被控制器采纳的动作查询辅助视觉 token 聚合；LIBERO 上裁剪 87.5% token 后，两种模型预测速度分别提升 1.62 倍和 1.20 倍。",
+        "relevanceZh": "对应 AeroBrain 的视觉 token 预算，但裁剪主要是当前输入特征。",
+        "recommendationZh": "同样剪枝率并不保证同样延迟收益，适合做消融。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.27226",
+        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "VLA",
+          "具身智能"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.27226",
+        "pdfUrl": "https://arxiv.org/pdf/2612.27226",
+        "summaryZh": "机器人先观察再收到指令；基准用共享历史对应不同任务，ReWAM 只读取少量相关片段，并区分找错证据与用错证据。",
+        "relevanceZh": "贴合长期记忆不能在任务未知时过早丢掉信息的问题。",
+        "recommendationZh": "可把同段 Go2 记录配不同后置问题，测检索而非背路线。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26902",
+        "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "具身智能",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26902",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26902",
+        "summaryZh": "逐行流式生成操作计划，命令真正执行前用实时目标跟踪与本体观测复核，较大变化时取消队列并重规划。",
+        "relevanceZh": "对应高层 Agent 与低层执行器之间的指令新鲜度。",
+        "recommendationZh": "重点看执行前复核，首动作延迟不代表整任务耗时。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26742",
+        "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLA",
+          "具身智能"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26742",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26742",
+        "summaryZh": "Astra 负责子目标、执行预算及异常监控，VLA 执行动作；RoboMME 800 回合报告 97.1% 成功，54.9% 控制步无需再次审查。",
+        "relevanceZh": "是高层决策带低层专家的操作版参考。",
+        "recommendationZh": "可借鉴预算和触发式复查，不把基准结果视为真机。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26338",
+        "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "机器人策略 / RL",
+          "具身智能"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26338",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26338",
+        "summaryZh": "用动态分层 GRPO 训练分阶段监控器，异常时才暂停并把控制权交给慢速智能体；离线视频与闭环演示均来自仿真。",
+        "relevanceZh": "对应何时触发高层复核与重规划。",
+        "recommendationZh": "适合比较阶段特异报警与固定频率检查。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26675",
+        "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26675",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26675",
+        "summaryZh": "ReOPD 动态协调密集教师监督与环境奖励，并扩展到人类纠正片段；在两套操作基准中，训练出的 1B 学生超过对应 4B 教师。",
+        "relevanceZh": "提供 SFT 到 RL 后训练之外的蒸馏衔接方案。",
+        "recommendationZh": "可参考教师与奖励冲突时的更新规则及真机样本来源。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26856",
+        "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26856",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26856",
+        "summaryZh": "离线学习操作先验与进度，在线冻结 VLA 并更新轻量 actor-critic；用固定视觉语言监督器参与结果评估和复位。",
+        "relevanceZh": "对应基于部署回放的策略后训练。",
+        "recommendationZh": "重点看监督器与奖励、异常恢复和实时动作块的接口。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26920",
+        "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26920",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26920",
+        "summaryZh": "在真机 RL 中先生成纠正候选，再用动作条件世界模型预测角色掩码、深度和进度，筛除可能退步的纠正。",
+        "relevanceZh": "适合对比世界模型作为干预筛选器而非直接控制器。",
+        "recommendationZh": "看候选无法可靠预测时如何回退，不把模型筛选当形式安全保证。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.27229",
+        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.27229",
+        "pdfUrl": "https://arxiv.org/pdf/2612.27229",
+        "summaryZh": "Cardea 学习按状态调节动作对未来想象的注意力，保留想象结果本身；在七项困难仿真任务及真机实验中超过固定门控端点。",
+        "relevanceZh": "可分析何时值得启用额外前瞻。",
+        "recommendationZh": "门控可说明依赖程度，但不直接证明减少推理开销。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25986",
+        "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLA",
+          "世界模型"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25986",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25986",
+        "summaryZh": "用动作专家隐表征预测动作引发的潜在视觉变化，作为训练辅助目标，推理不引入额外计算；在多种操作基准上评估。",
+        "relevanceZh": "对应将动作与可观察后果绑定的轻量监督。",
+        "recommendationZh": "适合和仅从视觉语言预测未来的策略做对照。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26909",
+        "title": "Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.LG"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26909",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26909",
+        "summaryZh": "配对闭环试验中，几何监督提高了位姿探针表现，但在 372 个扰动起点上成功率由 72.04% 降至 62.37%。",
+        "relevanceZh": "直接提醒空间表征或代理损失的改进未必改善闭环。",
+        "recommendationZh": "优先看扰动起点与表示/动作指标的反向变化。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26939",
+        "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "topics": [
+          "世界模型"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26939",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26939",
+        "summaryZh": "EtherWM 用轨迹条件潜在转移预测、校正项和长短期参考支撑分钟级续写，并测试真机候选轨迹重排。",
+        "relevanceZh": "对应长时动作跟随和世界模型评分。",
+        "recommendationZh": "适合分别看视频质量、轨迹控制和重排成功率，而非合成一个指标。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26898",
+        "title": "WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "世界模型",
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26898",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26898",
+        "summaryZh": "WAIM 把末端位姿和夹爪状态渲染成统一动作图像，与未来 RGB 联合预测，再由各构型的小解码器恢复数值动作。",
+        "relevanceZh": "对应跨机器人动作表示如何共享。",
+        "recommendationZh": "值得看目标平台数据固定时加入其他构型演示的收益。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25745",
+        "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25745",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25745",
+        "summaryZh": "从互联网视频筛选 8.5 万小时带显式动作监督的数据，再经异构轨迹中训和下游适配；消融显示第三视角数据有补充收益。",
+        "relevanceZh": "可参考非遥操作视频的动作监督抽取。",
+        "recommendationZh": "重点确认第三视角收益与已有第一视角数据叠加后的比较。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25410",
+        "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25410",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25410",
+        "summaryZh": "通过共享全身动作表示结合人类第一视角、重渲染和少量遥操作；G1 三项任务按过程阶段评估，平均 63.2% 对仅遥操作的 32.9%。",
+        "relevanceZh": "对应跨构型数据与移动操作，不是纯导航。",
+        "recommendationZh": "留意报告是给中间阶段部分分数，而非全任务成功率。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25417",
+        "title": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "具身智能",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25417",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25417",
+        "summaryZh": "挖掘意图和实际结果不符的转移，整理为可复用技能；在未见的七件 T 恤上，冻结技能库成功率高于零样本智能体。",
+        "relevanceZh": "对应失败片段如何沉淀成执行恢复策略。",
+        "recommendationZh": "可借用意图与观测差异作为技能发现信号。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25700",
+        "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "eess.SY"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25700",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25700",
+        "summaryZh": "用可微世界模型根据硬件实测轨迹识别动力学参数；在真机上将不确定性用于细化随机化和在线负载估计。",
+        "relevanceZh": "对应四足或人形部署时的实时动力学适配。",
+        "recommendationZh": "值得看哪些参数因不可辨识而不应更新。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25825",
+        "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "VLA"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25825",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25825",
+        "summaryZh": "SHARP 只对第三视角图做单应变换，保持腕部图像和动作标签不变；在仿真及真机新视角上比较更重的视图合成。",
+        "relevanceZh": "是低成本的视角泛化基线。",
+        "recommendationZh": "可先用训练时二维增强做对照，不把它当真实三维重投影。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.25949",
+        "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.25949",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25949",
+        "summaryZh": "通过新环境中的简单探测收集动作和观察，用同一执行头做逆动力学适配，并约束参数变化以保护原操作能力。",
+        "relevanceZh": "对应无需新任务演示的相机或机器人配置变更。",
+        "recommendationZh": "值得看探测数据和实际任务演示之间的成本差。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26114",
+        "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "具身智能",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26114",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26114",
+        "summaryZh": "Narcissus 用普通视频和机器人几何建立可迭代数字孪生，分离快速物理与离线渲染，并以实机回放校准。",
+        "relevanceZh": "可对照仿真轨迹的渲染相似与控制转移。",
+        "recommendationZh": "重点看真实反馈修正哪种失败，不能只看画面像不像。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26477",
+        "title": "Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals",
+        "published": null,
+        "categories": [
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26477",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26477",
+        "summaryZh": "Inertial-JEPA 把对象相对惯性外推的偏差显式编码，并优先采样运动变化；在对象推理、Push-T 规划上验证。",
+        "relevanceZh": "与从长视觉历史提取运动事件的思路相关。",
+        "recommendationZh": "可比较突变抽样对稀有交互与普通时刻的影响。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26579",
+        "title": "Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning",
+        "published": null,
+        "categories": [
+          "cs.RO"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26579",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26579",
+        "summaryZh": "潜在世界模型预测交互轨迹并解码物理状态，再用 MPPI 滚动优化；在模拟移动操作与推箱中验证。",
+        "relevanceZh": "适合区分一次学动力学与在线换代价函数。",
+        "recommendationZh": "可参考代价接口，结论暂不外推到物理机器人。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.26913",
+        "title": "Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "topics": [
+          "VLA",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.26913",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26913",
+        "summaryZh": "用相对投影相机编码调整多视角注意力，并用受控内外参偏移测量策略鲁棒性。",
+        "relevanceZh": "对应多相机融合及视角转移。",
+        "recommendationZh": "实验协议可借鉴到更换安装位姿时的受控评测。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.27082",
+        "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+        "published": null,
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "topics": [
+          "具身智能",
+          "世界模型"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.27082",
+        "pdfUrl": "https://arxiv.org/pdf/2612.27082",
+        "summaryZh": "Act2See 把关节几何写入 URDF，另存任务进度及交互结果；用新观察选择探测、操作或停止。",
+        "relevanceZh": "适合参考显式几何记忆与任务状态分别维护。",
+        "recommendationZh": "值得看已经学过的关节先验何时减少重复探测。",
+        "topRank": null,
+        "evidence": "abstract"
+      },
+      {
+        "id": "2612.27022",
+        "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+        "published": null,
+        "categories": [
+          "cs.CV"
+        ],
+        "topics": [
+          "世界模型",
+          "机器人策略 / RL"
+        ],
+        "abstractUrl": "https://arxiv.org/abs/2612.27022",
+        "pdfUrl": "https://arxiv.org/pdf/2612.27022",
+        "summaryZh": "HandLoop 用轨迹世界模型恢复当前手部状态并预测多模态未来，再用该状态反查图像修正遮挡与深度歧义。",
+        "relevanceZh": "与从人类视频提取机器人训练监督关联。",
+        "recommendationZh": "重点比较图像反馈与纯轨迹先验对遮挡片段的表现。",
+        "topRank": null,
+        "evidence": "abstract"
+      }
+    ],
+    "trends": [
+      "MemFrontier 和 MOSAIC 都把长期记忆处理成按当前目标查证据的问题，而非直接把全历史塞给模型；前者还显式测试回访时变化。",
+      "LARO 用紧凑潜空间做前瞻，L1FT 直接压缩动作生成步数；两者优化的耗时边界不同，不能只比较文中的 Hz 或倍数。",
+      "RUABench 和 LIBERO-Belt 把推理等待计入场景推进，TwinTrial 则用真机逐回合配对检查想象评估；对部署而言，单个离线总分掩盖了时序和判定误差。",
+      "ADAPT-M、ReOPD 和 GigaBrain-R0 分别从动作先验、教师与奖励、真机在线更新切入，适合分开对照训练收益与执行成本。"
+    ]
+  }
+}
