@@ -1,0 +1,70 @@
+{
+  "digest": {
+    "date": "2026-12-28",
+    "timezone": "Asia/Shanghai",
+    "status": "no_new_listing",
+    "statusNote": "截至北京时间 12 月 28 日 14:01，七类官方 New 和 Recent 仍显示 12 月 25 日批次；核对全部 498 篇首发 ID，类别计数与已归档批次一致，今日尚无新增官方批次，不重复计入。下次继续检查 Recent 是否补发。",
+    "sourceBatch": "no_new_listing:2026-12-28|cs.AI:2026-12-25|cs.CL:2026-12-25|cs.CV:2026-12-25|cs.LG:2026-12-25|cs.RO:2026-12-25|eess.IV:2026-12-25|stat.ML:2026-12-25",
+    "checkedAt": "2026-12-28T06:01:37Z",
+    "selectionPolicy": "new_submissions_only",
+    "categories": [
+      {
+        "category": "cs.CV",
+        "officialDate": "2026-12-25",
+        "newCount": 112,
+        "sourceUrl": "https://arxiv.org/list/cs.CV/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.AI",
+        "officialDate": "2026-12-25",
+        "newCount": 119,
+        "sourceUrl": "https://arxiv.org/list/cs.AI/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.LG",
+        "officialDate": "2026-12-25",
+        "newCount": 97,
+        "sourceUrl": "https://arxiv.org/list/cs.LG/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.RO",
+        "officialDate": "2026-12-25",
+        "newCount": 72,
+        "sourceUrl": "https://arxiv.org/list/cs.RO/new",
+        "state": "verified"
+      },
+      {
+        "category": "cs.CL",
+        "officialDate": "2026-12-25",
+        "newCount": 79,
+        "sourceUrl": "https://arxiv.org/list/cs.CL/new",
+        "state": "verified"
+      },
+      {
+        "category": "stat.ML",
+        "officialDate": "2026-12-25",
+        "newCount": 10,
+        "sourceUrl": "https://arxiv.org/list/stat.ML/new",
+        "state": "verified"
+      },
+      {
+        "category": "eess.IV",
+        "officialDate": "2026-12-25",
+        "newCount": 9,
+        "sourceUrl": "https://arxiv.org/list/eess.IV/new",
+        "state": "verified"
+      }
+    ],
+    "counts": {
+      "beforeDedup": 0,
+      "afterDedup": 0,
+      "relevant": 0,
+      "selected": 0
+    },
+    "papers": [],
+    "trends": []
+  }
+}
