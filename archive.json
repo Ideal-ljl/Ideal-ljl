@@ -1,6 +1,13 @@
 {
   "archive": [
     {
+      "date": "2026-12-31",
+      "status": "partial",
+      "sourceBatch": "cs.AI:2026-12-31|cs.CL:2026-12-31|cs.CV:2026-12-31|cs.LG:2026-12-31|cs.RO:2026-12-31|eess.IV:2026-12-31|stat.ML:2026-12-31",
+      "updatedAt": "2026-12-31T06:00:10.475Z",
+      "count": 50
+    },
+    {
       "date": "2026-12-30",
       "status": "partial",
       "sourceBatch": "cs.AI:2026-12-29|cs.AI:2026-12-30|cs.CL:2026-12-29|cs.CL:2026-12-30|cs.CV:2026-12-29|cs.CV:2026-12-30|cs.LG:2026-12-29|cs.LG:2026-12-30|cs.RO:2026-12-29|cs.RO:2026-12-30|eess.IV:2026-12-29|eess.IV:2026-12-30|stat.ML:2026-12-29|stat.ML:2026-12-30",
